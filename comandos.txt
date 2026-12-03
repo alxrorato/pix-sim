@@ -1,0 +1,3 @@
+O Flyway avisa No migrations found. Isso é esperado, porque ainda não há nenhuma migration
+
+docker compose up -d, depois ./mvnw spring-boot:run

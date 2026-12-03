@@ -38,7 +38,7 @@ docker compose up -d                   # postgres, redis, kafka (arquivo criado 
 ### Banco de dados
 Persistência de produção: PostgreSQL. O schema pertence às migrations do Flyway em
 `src/main/resources/db/migration` (`V<n>__descricao.sql`); o Hibernate fica com `ddl-auto: validate`
-e nunca gera schema. Conexão em `src/main/resources/application.yaml`, sobrescrevível por
+e nunca gera schema. Conexão em `src/main/resources/application.yml`, sobrescrevível por
 `DB_URL` / `DB_USERNAME` / `DB_PASSWORD`. Preparo do ambiente local: README. **H2 não é usado em nenhum perfil.**
 
 ## Processo de desenvolvimento

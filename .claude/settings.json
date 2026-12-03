@@ -12,8 +12,6 @@
       "Write(./.claude/**)",
       "Edit(./.git/**)",
       "Write(./.git/**)",
-      "Edit(./.github/workflows/**)",
-      "Write(./.github/workflows/**)",
       "Edit(./mvnw)",
       "Write(./mvnw)",
       "Edit(./.mvn/**)",

@@ -28,7 +28,7 @@ PROTECTED_PATTERNS=(
   # Integridade da ferramenta de build
   ".mvn/" "mvnw"
   # CI / deploy
-  ".github/workflows" "Dockerfile" "docker-compose"
+  #".github/workflows" "Dockerfile" "docker-compose"
   # Guardrails do próprio Claude
   ".claude/"
   # Internos do git

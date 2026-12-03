@@ -1,4 +1,9 @@
 HELP.md
+docs/pom-pendencias.md
+
+# Segredos locais (o modelo versionado e o .env.example)
+.env
+
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
