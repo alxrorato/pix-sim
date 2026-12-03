@@ -1,5 +1,6 @@
 ---
 name: commit-summary
+model: claude-sonnet-5-5
 description: Resume as alterações na branch atual e sugere uma mensagem de commit
 context: fork
 allowed-tools: Bash(git *), Bash(bash *), Read

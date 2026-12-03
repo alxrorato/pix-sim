@@ -1,5 +1,6 @@
 ---
 name: review
+model: claude-opus-4-8
 allowed-tools: Read, Bash
 description: >-
 Revisão de arquitetura e qualidade de código de alterações ainda não consolidadas (Etapa 4 do processo de desenvolvimento). Utilize após um ciclo de `/accept` + `/tdd`, antes de realizar o commit, para identificar aspectos que testes bem-sucedidos não revelam: violações de arquitetura, erros de nomenclatura, asserções fracas, desvios em relação ao contrato e lacunas na cobertura de especificações.

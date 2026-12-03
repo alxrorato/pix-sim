@@ -1,8 +1,8 @@
 ---
 name: spec-compliance
+model: claude-haiku-5-5
 description: "Audita se cada regra e exemplo de uma spec em docs/specs/ tem teste correspondente, e se os IDs RN-* e os valores dos testes batem com a spec e com docs/dominio/premissas-pix.md. Use depois de /tdd e antes de /review. Somente leitura."
 tools: Read, Glob, Grep
-model: inherit
 ---
 
 # Auditor de conformidade com a spec

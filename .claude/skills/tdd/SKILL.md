@@ -1,6 +1,6 @@
 ---
 name: tdd
-model: não utilize o claude-sonnet-4-6
+model: claude-sonnet-5-5
 allowed-tools: Read, Write, Edit, Bash
 description: >-
   Execute UM ciclo interno de TDD — RED (vermelho) → GREEN (verde) → REFACTOR (refatorar) → CHALLENGE (desafiar) → STOP (parar)
