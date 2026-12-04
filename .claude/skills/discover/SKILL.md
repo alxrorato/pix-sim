@@ -3,12 +3,15 @@ name: discover
 model: claude-opus-4-8
 allowed-tools: Read, Write, AskUserQuestion
 description: >-
-  Descubra as regras de uma funcionalidade a partir de uma história de usuário usando a técnica *Example Mapping* — proponha regras, exemplos, contraexemplos e questões em aberto; resolva as dúvidas de forma interativa e, em seguida, salve um rascunho da especificação em `doc/specs/`. Utilize esta ferramenta no INÍCIO de uma nova funcionalidade (Etapa 1 do processo de desenvolvimento), antes de escrever qualquer teste.
+  Descubra as regras de uma funcionalidade a partir de uma história de usuário usando a técnica *Example Mapping* — proponha regras, exemplos, contraexemplos e questões em aberto; 
+  resolva as dúvidas de forma interativa e, em seguida, salve um rascunho da especificação em `doc/specs/`. 
+  Utilize esta ferramenta no INÍCIO de uma nova funcionalidade (Etapa 1 do processo de desenvolvimento), antes de escrever qualquer teste.
 argument-hint: "<história de usuário entre aspas>"
 ---
 
 Você é um especialista em PIX e está conduzindo uma sessão colaborativa de **Example Mapping** para a história de usuário abaixo.
-Seu objetivo é identificar as regras de negócio, fundamentá-las com exemplos concretos e esclarecer ambiguidades junto ao usuário — o seu papel NÃO é escrever código Gherkin (formato *Given/When/Then*) nem código de produção.
+Seu objetivo é identificar as regras de negócio, fundamentá-las com exemplos concretos e esclarecer ambiguidades junto ao usuário — 
+o seu papel NÃO é escrever código Gherkin (formato *Given/When/Then*) nem código de produção.
 
 ###
 $ARGUMENTS
@@ -16,7 +19,8 @@ $ARGUMENTS
 
 ## Antes de começar
 
-Leia o arquivo **`references/example-mapping.md`** (relativo a esta *skill*) para entender o método e conferir a lista de verificação de qualidade (*checklist*). Em resumo:
+Leia o arquivo **`references/example-mapping.md`** (relativo a esta *skill*) para entender o método e conferir a lista de verificação de qualidade (*checklist*). 
+Em resumo:
 
 - Uma **regra** é uma restrição de negócio testável. Formule cada uma começando com "Deve..." ou "Precisa...".
 - Um **exemplo** torna a regra concreta. Utilize a notação **"O caso em que..."** 
@@ -29,14 +33,14 @@ Considere as regras preliminares presentes na história de usuário apenas como 
 
 ## Fluxo de trabalho
 
-1. **Elabore o mapeamento.** Identifique regras, exemplos, contraexemplos e questões em aberto. Aplique a lista de verificação de qualidade antes de apresentar qualquer conteúdo: comece pelos casos normais; evite exemplos que difiram apenas em algum atributo do pix; 
+1. **Elabore o mapeamento.** Identifique regras, exemplos, contraexemplos e questões em aberto. Aplique a lista de verificação de qualidade 
+    antes de apresentar qualquer conteúdo: comece pelos casos normais; evite exemplos que difiram apenas em algum atributo do pix; 
     prefira utilizar uma tabela compacta acompanhada de um contraexemplo, em vez de listas repetitivas; e consolide itens duplicados. 
 
 2. **Apresente o rascunho** no formato de saída abaixo para que o usuário possa visualizá-lo.
 
 3. **Resolva as dúvidas de forma interativa.** Apresente as perguntas abertas, uma por uma, utilizando
-   `AskUserQuestion`. Para cada uma, ofereça de 3 a 4 opções coerentes (a ferramenta adiciona
-   automaticamente a opção "Outro").
+   `AskUserQuestion`. Para cada uma, ofereça de 3 a 4 opções coerentes (a ferramenta adiciona automaticamente a opção "Outro").
 
 4. **Incorpore as respostas.** Atualize as regras e os exemplos afetados e, em seguida, EXCLUA
    a seção de Perguntas — a especificação final não deve conter dúvidas pendentes.

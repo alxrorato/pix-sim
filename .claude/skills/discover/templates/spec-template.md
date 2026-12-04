@@ -17,7 +17,8 @@ Remova todos os comentários (incluindo este bloco) da especificação final.
 
 ### Regra: Deve <restrição única e testável, expressa como uma obrigação>
 
-<Esclarecimento opcional de uma ou duas frases: escopo, definição de um termo-chave ou como esta regra se relaciona com (ou substitui) uma regra em outra especificação. Omitir se a regra for autoexplicativa.>
+<Esclarecimento opcional de uma ou duas frases: escopo, definição de um termo-chave ou como esta regra se relaciona com (ou substitui) uma regra em outra especificação. 
+Omitir se a regra for autoexplicativa.>
 
 <!-- Formato de tabela — utilize quando as entradas variarem de forma independente. Inclua uma linha de limite (boundary row). -->
 

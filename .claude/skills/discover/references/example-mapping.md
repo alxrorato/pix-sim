@@ -1,6 +1,9 @@
 # Mapeamento de Exemplos (Example Mapping) — método e critério de qualidade
 
-O Mapeamento de Exemplos é uma conversa breve e estruturada que decompõe uma história de usuário nas regras que a regem, fundamenta cada regra com exemplos concretos e expõe as questões que impedem um consenso. Ele gera um entendimento compartilhado *antes* que qualquer teste ou código seja escrito. Os quatro elementos fundamentais correspondem aos clássicos cartões de quatro cores:
+O Mapeamento de Exemplos é uma conversa breve e estruturada que decompõe uma história de usuário nas regras que a regem, 
+fundamenta cada regra com exemplos concretos e expõe as questões que impedem um consenso. 
+Ele gera um entendimento compartilhado *antes* que qualquer teste ou código seja escrito. 
+Os quatro elementos fundamentais correspondem aos clássicos cartões de quatro cores:
 
 | Cartão (cor) | O que é | Em nossas especificações |
 |---|---|---|
@@ -17,11 +20,12 @@ Um grande número de cartões vermelhos indica que a história ainda não está 
 - Uma regra = uma restrição de negócio testável. Se uma frase precisar de um "e" para unir duas restrições independentes, divida-a em duas regras.
 - Formule cada regra usando **"Deve…"** ou **"Precisa…"**, de modo que soe como uma obrigação.
 - As regras referem-se ao comportamento do negócio, não ao mecanismo. Nada de endpoints, telas, SQL ou nomes de classes.
-- Uma especificação posterior pode **substituir** uma regra definida anteriormente — declare isso explicitamente e mencione a especificação original, em vez de simplesmente contradizê-la de forma implícita.
+- Uma especificação posterior pode **substituir** uma regra definida anteriormente — declare isso explicitamente e mencione a especificação original, 
+  em vez de simplesmente contradizê-la de forma implícita.
 
 ## Exemplos
 
-- Um exemplo torna uma regra concreta e passível de verificação. Adote, por padrão, o formato de frase **"Aquele em que..."**: *Aquele em que um correntista envia R$5.000,00 no período diurno a partir de um dispositivo cadastrado Ge o resultado datransferência é "concluída"*
+- Um exemplo torna uma regra concreta e passível de verificação. Adote, por padrão, o formato de frase **"Aquele em que..."**: *Aquele em que um correntista envia R$5.000,00 no período diurno a partir de um dispositivo cadastrado e o resultado da transferência é "concluída"*
 - Quando os dados de entrada de uma regra **variam de forma independente**, utilize uma tabela (em formato Markdown) — uma coluna para cada dado de entrada e uma para o resultado. Tabelas são mais compactas e ajudam a identificar lacunas:
 
 | Período | Dispositivo | Valor da transferência | Já enviado no período/dia | Resultado |
