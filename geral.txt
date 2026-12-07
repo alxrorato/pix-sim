@@ -1,0 +1,38 @@
+O Flyway avisa No migrations found. Isso é esperado, porque ainda não há nenhuma migration
+
+docker compose up -d, depois ./mvnw spring-boot:run
+
+# Exemplos de histórioas de usuário:
+Fase 1: identidade
+Cadastro e login: Como cliente, quero me cadastrar e fazer login, para acessar minhas contas com segurança.
+(Não há regra RN-* ainda; o discover vai propor IDs novos, e as regras de segurança estão no security.md.)
+
+Fase 2: conta e ledger
+Criar conta: Como cliente, quero criar uma conta corrente, para poder receber e enviar dinheiro. (RN-CC-01 a RN-CC-04, com limite de 5 contas por cliente.)
+Extrato: Como titular, quero consultar meu saldo e meu extrato, para acompanhar minhas movimentações.
+Depósito simulado: Como titular, quero depositar um valor na minha conta (simulado), para ter saldo para usar nos testes.
+
+Fase 3: chaves Pix
+Cadastrar chave: Como titular pessoa física, quero cadastrar uma chave Pix (CPF, e-mail, celular ou aleatória), para receber pagamentos por ela. (RN-CH-01 a RN-CH-05, com o limite de 5 chaves por conta.)
+Consultar chave: Como pagador, quero consultar uma chave antes de pagar, para confirmar o destinatário pelos dados mascarados. (RN-CH-08.)
+
+Fase 4: transferência e limites
+Transferir por chave: Como titular, quero transferir Pix por chave para outra conta do mesmo banco, para pagar alguém na hora. (RN-TR-01, 02, 03 e 06: valor positivo, irrevogável, EndToEndId, débito e crédito juntos.)
+Limite noturno: Como titular, quero que o meu limite noturno seja respeitado entre 20h e 6h, para me proteger de uso indevido. (RN-LM-02, com R$ 1.000,00 como limite padrão.)
+Dispositivo novo: Como titular que acabou de trocar de celular, quero que um dispositivo não cadastrado tenha limite reduzido, para limitar o estrago se alguém acessar minha conta. (RN-LM-05.)
+
+Fase 5: idempotência
+Reenvio seguro: Como cliente com conexão instável, quero reenviar o mesmo Pix sem que o dinheiro saia duas vezes, para não pagar em duplicidade. (RN-TR-08.)
+Fases seguintes
+Devolução: Como recebedor, quero devolver total ou parcialmente um Pix recebido, para corrigir um pagamento indevido. (RN-DV-)*
+Contestação: Como vítima de golpe, quero contestar um Pix em até 80 dias, para tentar recuperar o valor. (RN-MD-01 e 02.)
+Como usar no /discover
+
+Passe uma história por vez, junto com a indicação das regras. Por exemplo:
+
+/discover Como titular, quero que o meu limite noturno seja respeitado entre 20h e 6h, para me proteger de uso indevido. Considere RN-LM-02 e RN-LM-08 em docs/dominio/premissas-pix.md.
+Dicas:
+- Comece pelas três primeiras fases, porque as histórias de transferência dependem de conta, ledger e chave já existirem.
+- Mantenha cada história pequena. "Transferir Pix" inteiro é grande demais; o limite noturno, o dispositivo novo e a idempotência são histórias separadas, cada uma com poucos exemplos.
+- Você não precisa escrever as regras na história. O discover lê as premissas e faz as perguntas. Citar os IDs só ajuda a direcioná-lo.
+- Regras [VALIDAR]: as histórias de MED e devolução tocam regras marcadas assim nas premissas. Antes de rodar o discover nelas, vale usar o /verificar-regra-pix.

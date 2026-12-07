@@ -2,7 +2,7 @@
 name: accept
 model: claude-sonnet-5-5
 description: Escrever um teste de aceitação que falha para a próxima regra da especificação
-argument-hint: "<nome da regra> @doc/specs/<funcionalidade>.md"
+argument-hint: "<nome da regra> @docs/specs/<funcionalidade>.md"
 ---
 Escreva um teste de aceitação que falha para: $ARGUMENTS
 

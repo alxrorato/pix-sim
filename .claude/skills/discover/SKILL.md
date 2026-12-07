@@ -4,7 +4,7 @@ model: claude-opus-4-8
 allowed-tools: Read, Write, AskUserQuestion
 description: >-
   Descubra as regras de uma funcionalidade a partir de uma história de usuário usando a técnica *Example Mapping* — proponha regras, exemplos, contraexemplos e questões em aberto; 
-  resolva as dúvidas de forma interativa e, em seguida, salve um rascunho da especificação em `doc/specs/`. 
+  resolva as dúvidas de forma interativa e, em seguida, salve um rascunho da especificação em `docs/specs/`. 
   Utilize esta ferramenta no INÍCIO de uma nova funcionalidade (Etapa 1 do processo de desenvolvimento), antes de escrever qualquer teste.
 argument-hint: "<história de usuário entre aspas>"
 ---
@@ -47,7 +47,7 @@ Considere as regras preliminares presentes na história de usuário apenas como 
 
 5. **Apresente a especificação completa** para revisão. NÃO a salve ainda.
 
-6. **Após a aprovação, salve** a especificação em `doc/specs/<feature>.md`, seguindo a
+6. **Após a aprovação, salve** a especificação em `docs/specs/<feature>.md`, seguindo a
    estrutura definida em **`templates/spec-template.md`**. Utilize um identificador (`slug`) em *kebab-case* para `<feature>`, derivado da *user story*.
 
 ## Formato de saída (durante a sessão)
